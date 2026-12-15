@@ -3,7 +3,7 @@
 A self-contained Java benchmark suite that replicates all major performance experiments from the paper:
 
 > **"Virtual Threads in JDK 24 and JDK 25: Performance, Scalability, and Production Migration for Enterprise Spring Boot Applications"**
-> Pradeep Kumar / Bharadwaj, 2026
+> Pradeep Kumar , 2026
 
 Covers 7 scenarios — ThreadLocal overhead, JDBC pool saturation, ScopedValue context propagation, semaphore resource control, HTTP load simulation, carrier-thread pinning, and structured concurrency fan-out. No external dependencies. Runs on JDK 21+ with `--enable-preview`.
 
@@ -241,4 +241,4 @@ benchMarking-virtualThreads-jdk25/
 - JEP 491 — Synchronize Virtual Threads without Pinning (JDK 24)
 - JEP 505 — Structured Concurrency (JDK 25)
 - JEP 506 — Scoped Values (JDK 25)
-- Paper: *Virtual Threads in JDK 24 and JDK 25* — Pradeep Kumar / Bharadwaj, 2026
+- Paper: *Virtual Threads in JDK 24 and JDK 25* — Pradeep Kumar , 2026
